@@ -1,0 +1,89 @@
+/* ==================== BANNER ==================== */
+.banner {
+  margin-bottom: 20px;
+  height: 35rem;
+  position: relative;
+  overflow: hidden;
+}
+
+#banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -2;
+}
+
+.bg-overlay {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to bottom,
+    rgba(17,17,17,1) 0%,
+    rgba(17,17,17,0) 15%,
+    rgba(17,17,17,0) 85%,
+    rgba(17,17,17,1) 100%
+  );
+}
+
+.banner__contents {
+  padding-top: 120px;
+  margin-left: 20px;
+}
+
+.banner__title {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.banner__description {
+  width: 45rem;
+  line-height: 1.3;
+  font-size: 20px;
+  font-weight: 500;
+  max-width: 560px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Boutons */
+.banner__button {
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 3px;
+  padding: 10px 20px;
+  margin-right: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play {
+  background-color: #fdfdfd;
+  color: #111;
+}
+
+.info {
+  color: #fff;
+  background-color: rgba(216,216,216,0.459);
+}
+
+.play:hover {
+  background-color: rgb(204,204,204);
+  transition: all 0.2s;
+}
+
+.info:hover {
+  background-color: rgba(216,216,216,0.185);
+  transition: all 0.2s;
+}

@@ -1,32 +1,110 @@
-# Netflix Website Layout Recreation using HTML and CSS
+# StreamFlix
 
-## Description
+StreamFlix est une application web de type **Netflix**, qui permet de consulter les films et séries récents, le top 10 des films en France, et d’effectuer des recherches de contenus grâce à l’API **TheMovieDB**. Ce projet est conçu avec **HTML**, **CSS**, et **JavaScript (ES Modules)**.
 
-The project aims to replicate the layout and visual design of the Netflix website using HTML and CSS. It involves creating various components such as the navigation bar, content sections, and footer, with the goal of faithfully reproducing the appearance and functionality of the original site.
+---
 
-## Key Features
+## 📂 Structure du projet
 
-- **Semantic HTML:** Utilizing semantic HTML markup to structure the content of each page, ensuring accessibility and search engine optimization.
-- **CSS Styling:** Implementing CSS styles to mimic the layout, colors, typography, and visual elements characteristic of Netflix.
-- **Responsive Design:** Adapting the website layout to different screen sizes and devices, providing a seamless user experience across desktops and tablets.
-- **Component Reproduction:** Creating components like the navigation bar, banner section, and content rows, adhering to the design patterns of the Netflix website.
-- **Image Integration:** Incorporating relevant images and icons to represent movie and series posters, enhancing the visual appeal of the website.
-- **Interactivity:** Adding basic interactive elements such as hover effects and clickable buttons to improve user engagement and navigation.
+```
+StreamFlix/
+│
+├─ index.html                 # Page d'accueil
+├─ css/
+│  ├─ style.css               # Fichier principal qui importe tous les autres CSS
+│  ├─ index.css               # Reset et styles globaux
+│  ├─ navbar.css              # Styles de la barre de navigation
+│  ├─ banner.css              # Styles du banner
+│  ├─ rows.css                # Styles des rangées (Top10, films et séries)
+│  ├─ search.css              # Styles du champ de recherche et résultats
+│  ├─ footer.css              # Styles du footer
+│  ├─ responsive.css          # Styles responsive pour mobile et tablette
+│  └─ animations.css          # Animations CSS
+│
+├─ js/
+│  ├─ config.js               # Configuration API et fonctions utilitaires
+│  ├─ banner.js               # Gestion du banner aléatoire
+│  ├─ rows.js                 # Gestion des rangées de films/séries
+│  ├─ search.js               # Gestion de la recherche
+│  ├─ dropdown.js             # Gestion du menu avatar
+│  ├─ menu.js                 # Gestion du menu hamburger
+│  └─ main.js                 # Initialisation de l’application
+│
+└─ images/                    # Contient toutes les images locales (avatars, icônes)
+```
 
-## Project Goals
+---
 
-1. **Visual Fidelity:** Achieving a layout that closely resembles the original Netflix design, including color schemes, typography, and element positioning.
-2. **Responsive Functionality:** Ensuring the website functions smoothly on various devices and screen sizes, maintaining consistency and usability.
-3. **Browser Compatibility:** Testing the website on different web browsers to ensure compatibility and consistent rendering across platforms.
-4. **Accessibility:** Prioritizing accessibility features to ensure the website is usable for individuals with disabilities, adhering to web accessibility standards.
-5. **Code Organization:** Writing clean, modular, and well-commented HTML and CSS code to facilitate maintenance and future updates.
+## ⚡ Fonctionnalités
 
-## Tools Used
+1. **Banner aléatoire**
+2. **Top 10 films**
+3. **Films et séries récents**
+4. **Recherche instantanée**
+5. **Menu avatar déroulant**
+6. **Menu hamburger responsive**
+7. **Responsive design**
 
-- **Code Editor:** [Visual Studio Code](https://code.visualstudio.com/)
-- **Web Browser:** [Google Chrome](https://www.google.com/chrome/)
-- **Browser DevTools:** Used for debugging and styling adjustments during development.
+---
 
-## Additional Notes
+## ⚙️ Technologies utilisées
 
-This project serves as a learning exercise and practice opportunity for front-end development skills, particularly in HTML and CSS. It's important to note that this is a static imitation project focused on replicating the visual appearance of the Netflix website and does not include advanced functionalities such as video streaming or user account management.
+* HTML5
+* CSS3
+* JavaScript (ES6 Modules)
+* API TheMovieDB
+* Live Server (ou serveur local)
+
+---
+
+## 💻 Installation et lancement
+
+1. Clonez ou téléchargez le projet.
+2. Ouvrez `index.html` via **Live Server**.
+
+---
+
+## 🔑 Configuration de l’API
+
+Dans `js/config.js`, configurez votre clé API TheMovieDB :
+
+```javascript
+export const API_KEY = "e4b90327227c88daac14c0bd0c1f93cd";
+export const BASE_URL = "https://api.themoviedb.org/3";
+export const IMAGE_BASE_URL = "https://image.tmdb.org/t/p/original";
+```
+
+---
+
+## 🛠️ Organisation des fichiers JS
+
+* `config.js` → constantes et fonction `fetchData()`
+* `banner.js` → affiche un film aléatoire dans le banner
+* `rows.js` → gère les rangées Top 10, films récents, séries récentes
+* `search.js` → recherche instantanée et affichage des résultats
+* `dropdown.js` → menu avatar
+* `menu.js` → menu hamburger
+* `main.js` → initialise l’application
+
+---
+
+## 💻 Organisation CSS
+
+Le fichier principal `css/style.css` importe tous les autres fichiers CSS :
+
+```css
+@import url('index.css');
+@import url('navbar.css');
+@import url('banner.css');
+@import url('rows.css');
+@import url('search.css');
+@import url('footer.css');
+@import url('responsive.css');
+@import url('animations.css');
+```
+
+---
+
+## ✅ Notes importantes
+
+* Pour utiliser les **modules ES6**, ouvrez le projet via un serveur local.
